@@ -1,0 +1,16 @@
+[StartTime]
+ASM - Sim - Copy-S2.MFC=32s
+[SolverState]
+ASM - Sim - Copy-S2.MFC=2
+[MainFrame]
+ASM - Sim - Copy-S2.MFC=MCAAAAAAAAAAAAAABAAAAAAAPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPJLCAAAAALLBAAAAABCEAAAAAOICAAAAA
+[ShowMin]
+ASM - Sim - Copy-S2.MFC=No
+[SolverType]
+ASM - Sim - Copy-S2.MFC=Linear Analysis
+[StudyType]
+ASM - Sim - Copy-S2.MFC=0
+[StudyName]
+ASM - Sim - Copy-S2.MFC=S2
+[Solver]
+ASM - Sim - Copy-S2.MFC=Sparse
