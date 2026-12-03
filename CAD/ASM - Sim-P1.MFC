@@ -1,0 +1,16 @@
+[StartTime]
+ASM - Sim-P1.MFC=1m:3s
+[SolverState]
+ASM - Sim-P1.MFC=2
+[MainFrame]
+ASM - Sim-P1.MFC=MCAAAAAAAAAAAAAABAAAAAAAPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPPJLCAAAAALLBAAAAABCEAAAAAOICAAAAA
+[ShowMin]
+ASM - Sim-P1.MFC=No
+[SolverType]
+ASM - Sim-P1.MFC=Linear Analysis
+[StudyType]
+ASM - Sim-P1.MFC=0
+[StudyName]
+ASM - Sim-P1.MFC=P1
+[Solver]
+ASM - Sim-P1.MFC=Sparse
