@@ -1,0 +1,40 @@
+Start study: P1 Friday, December 4, 2026 4:09:29 AM
+A friction coefficient greater than 0.2 might cause convergence issues when running the study. To avoid such convergence issues, set the friction coefficient to less than 0.2. Contact definitions detected with friction coefficient greater than 0.2:
+
+Global Interaction
+
+Click OK to continue running the study.
+Click Cancel to stop.
+End study: P1 Friday, December 4, 2026 4:09:31 AM
+Start study: P2 Friday, December 4, 2026 4:10:37 AM
+A friction coefficient greater than 0.2 might cause convergence issues when running the study. To avoid such convergence issues, set the friction coefficient to less than 0.2. Contact definitions detected with friction coefficient greater than 0.2:
+
+Global Interaction
+
+Click OK to continue running the study.
+Click Cancel to stop.
+End study: P2 Friday, December 4, 2026 4:10:39 AM
+Start study: P3 Friday, December 4, 2026 4:11:43 AM
+A friction coefficient greater than 0.2 might cause convergence issues when running the study. To avoid such convergence issues, set the friction coefficient to less than 0.2. Contact definitions detected with friction coefficient greater than 0.2:
+
+Global Interaction
+
+Click OK to continue running the study.
+Click Cancel to stop.
+End study: P3 Friday, December 4, 2026 4:11:44 AM
+Start study: P4 Friday, December 4, 2026 4:12:46 AM
+A friction coefficient greater than 0.2 might cause convergence issues when running the study. To avoid such convergence issues, set the friction coefficient to less than 0.2. Contact definitions detected with friction coefficient greater than 0.2:
+
+Global Interaction
+
+Click OK to continue running the study.
+Click Cancel to stop.
+End study: P4 Friday, December 4, 2026 4:12:48 AM
+Start study: P5 Friday, December 4, 2026 4:13:50 AM
+A friction coefficient greater than 0.2 might cause convergence issues when running the study. To avoid such convergence issues, set the friction coefficient to less than 0.2. Contact definitions detected with friction coefficient greater than 0.2:
+
+Global Interaction
+
+Click OK to continue running the study.
+Click Cancel to stop.
+End study: P5 Friday, December 4, 2026 4:13:51 AM
