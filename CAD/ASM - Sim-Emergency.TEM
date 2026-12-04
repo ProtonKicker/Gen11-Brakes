@@ -1,0 +1,665 @@
+
+****************************************************************
+****************************************************************
+**                                                            **
+**                                                            **
+**  SSS  III  M    M  U  U  L     A  TTTTT  III    OO   N   N **
+** S      I   MM  MM  U  U  L    A A   T     I    O  O  NN  N **
+**  SS    I   M MM M  U  U  L    AAA   T     I    O  O  N N N **
+**    S   I   M    M  U  U  L    A A   T     I    O  O  N  NN **
+** SSS   III  M    M   UU   LLL  A A   T    III    OO   N   N **
+**                                                            **
+**                                                            **
+**       SOLIDWORKS Simulation Heat Transfer 2026 SP2.1       **
+**                 Simulation Premium Package                 **
+**           Distributed By: SOLIDWORKS Corporation           **
+**               21255 Burbank Blvd Suite 400                 **
+**               Woodland Hills, California 91367             **
+**               Telephone Number (774)556-3100               **
+**         Copyright 1988-2017 SOLIDWORKS Corporation         **
+**                                                            **
+****************************************************************
+****************************************************************
+
+
+ SYSTEM OF UNITS:
+ International System of Units, SI, is used for all input/output data.
+ Common Quantities:
+ Length:meter, Mass:kilogram, Time:second, Temperature:kelvin
+ Force:newton, Pressure also stress:pascal, Energy:joule, Power:watt
+
+ NUMBER OF PHYSICAL CORES USED TO RUN SIMULATION:  0
+
+ Total number of nodes                      =     48529
+ Total number of elements                   =     25314
+
+ First order elements
+ Using PCG Solver
+
+ Final analysis time                        =    3.0600    
+ Time step increment                        =   0.20000    
+ Total number of time steps                 =        16
+
+ Type of analysis      :     Linear Transient
+
+
+Nodal temperature results at time step =     1     (Time =    0.200000    )
+--------------------------------------------------------------------------------
+
+    Node   Temperature      Node   Temperature      Node   Temperature      Node   Temperature
+ ================================================================================================
+
+
+   Tmax  =  344.62997    
+   Tmin  =  309.23122    
+
+
+
+Nodal Gradient and Heat Flux at time step =     1  (Time = 0.20000000    )
+--------------------------------------------------------------------------------
+
+    Node  Gradient_X      Gradient_Y      Gradient_Z      Heat Flux_X     Heat Flux_Y     Heat Flux_Z
+ ==========================================================================================================
+
+ Minimum/Maximum Temperature Gradient and Heat Flux
+
+ Node            257             204             257             222             222             194
+ Min.     -26348.025      -163203.69      -241083.73      -2762315.9      -27936855.      -11908368.    
+ Node            222             222             194             257             204             257
+ Max.      36830.878       372491.39       158778.25       1976101.9       12240277.       18081280.    
+
+
+Nodal Heat Balance at time step =     1    (Time = 0.20000000    )
+--------------------------------------------------------------------------------
+    Node     Applied      Conduction      Convection       Radiation        Reaction   Sys. Internal         Balance
+ Input     25237.710      9.75003380E-12   0.0000000       0.0000000       0.0000000       5575.4271       17685.772    
+ Output   -9.4165464     -1.06366556E-11  -1230.3099       0.0000000       0.0000000      -29573.410      -17685.772    
+
+ Total Heating applied to the system      =  25228.293    
+ Heat convected from system to environment=  1230.3099    
+ Increase in the system internal energy   =  23997.983    
+ System heat balance=                     =-1.81535142E-09
+
+
+Nodal temperature results at time step =     2     (Time =    0.400000    )
+--------------------------------------------------------------------------------
+
+    Node   Temperature      Node   Temperature      Node   Temperature      Node   Temperature
+ ================================================================================================
+
+
+   Tmax  =  370.19385    
+   Tmin  =  307.85469    
+
+
+
+Nodal Gradient and Heat Flux at time step =     2  (Time = 0.40000001    )
+--------------------------------------------------------------------------------
+
+    Node  Gradient_X      Gradient_Y      Gradient_Z      Heat Flux_X     Heat Flux_Y     Heat Flux_Z
+ ==========================================================================================================
+
+ Minimum/Maximum Temperature Gradient and Heat Flux
+
+ Node            257             204             257             222             222             194
+ Min.     -25468.857      -150409.45      -237422.69      -2519212.1      -25400126.      -11118037.    
+ Node            222             222             194             257             204             257
+ Max.      33589.495       338668.35       148240.49       1910164.3       11280708.       17806702.    
+
+
+Nodal Heat Balance at time step =     2    (Time = 0.40000001    )
+--------------------------------------------------------------------------------
+    Node     Applied      Conduction      Convection       Radiation        Reaction   Sys. Internal         Balance
+ Input     23471.664      9.06841576E-12   0.0000000       0.0000000       0.0000000       5179.8940       16932.631    
+ Output   -8.7576098     -1.09654167E-11  -1224.3758       0.0000000       0.0000000      -27418.425      -16932.631    
+
+ Total Heating applied to the system      =  23462.906    
+ Heat convected from system to environment=  1224.3758    
+ Increase in the system internal energy   =  22238.531    
+ System heat balance=                     =-1.34605216E-09
+
+
+Nodal temperature results at time step =     3     (Time =    0.600000    )
+--------------------------------------------------------------------------------
+
+    Node   Temperature      Node   Temperature      Node   Temperature      Node   Temperature
+ ================================================================================================
+
+
+   Tmax  =  393.54410    
+   Tmin  =  306.69297    
+
+
+
+Nodal Gradient and Heat Flux at time step =     3  (Time = 0.60000001    )
+--------------------------------------------------------------------------------
+
+    Node  Gradient_X      Gradient_Y      Gradient_Z      Heat Flux_X     Heat Flux_Y     Heat Flux_Z
+ ==========================================================================================================
+
+ Minimum/Maximum Temperature Gradient and Heat Flux
+
+ Node            257             204             257             222             222             194
+ Min.     -23658.370      -138309.21      -223766.62      -2308961.2      -22672576.      -10148192.    
+ Node            222             222             194             257             204             257
+ Max.      30786.149       302301.01       135309.23       1774377.7       10373191.       16782496.    
+
+
+Nodal Heat Balance at time step =     3    (Time = 0.60000001    )
+--------------------------------------------------------------------------------
+    Node     Applied      Conduction      Convection       Radiation        Reaction   Sys. Internal         Balance
+ Input     21705.618      1.06906397E-11   0.0000000       0.0000000       0.0000000       4786.0572       15799.998    
+ Output   -8.0986732     -1.02127018E-11  -1211.0940       0.0000000       0.0000000      -25272.483      -15799.998    
+
+ Total Heating applied to the system      =  21697.520    
+ Heat convected from system to environment=  1211.0940    
+ Increase in the system internal energy   =  20486.426    
+ System heat balance=                     =-1.28238753E-09
+
+
+Nodal temperature results at time step =     4     (Time =    0.800000    )
+--------------------------------------------------------------------------------
+
+    Node   Temperature      Node   Temperature      Node   Temperature      Node   Temperature
+ ================================================================================================
+
+
+   Tmax  =  414.64446    
+   Tmin  =  305.66338    
+
+
+
+Nodal Gradient and Heat Flux at time step =     4  (Time = 0.80000001    )
+--------------------------------------------------------------------------------
+
+    Node  Gradient_X      Gradient_Y      Gradient_Z      Heat Flux_X     Heat Flux_Y     Heat Flux_Z
+ ==========================================================================================================
+
+ Minimum/Maximum Temperature Gradient and Heat Flux
+
+ Node            257             204             257             222             222             194
+ Min.     -22199.967      -127622.85      -213348.16      -2151870.8      -20414922.      -9264511.8    
+ Node            222             222             194             257             204             257
+ Max.      28691.610       272198.96       123526.82       1664997.5       9571713.6       16001112.    
+
+
+Nodal Heat Balance at time step =     4    (Time = 0.80000001    )
+--------------------------------------------------------------------------------
+    Node     Applied      Conduction      Convection       Radiation        Reaction   Sys. Internal         Balance
+ Input     19939.573      9.77504410E-12   0.0000000       0.0000000       0.0000000       4395.3760       14608.305    
+ Output   -7.4397365     -1.12662464E-11  -1190.5834       0.0000000       0.0000000      -23136.925      -14608.305    
+
+ Total Heating applied to the system      =  19932.133    
+ Heat convected from system to environment=  1190.5834    
+ Increase in the system internal energy   =  18741.549    
+ System heat balance=                     =-1.24964572E-09
+
+
+Nodal temperature results at time step =     5     (Time =     1.00000    )
+--------------------------------------------------------------------------------
+
+    Node   Temperature      Node   Temperature      Node   Temperature      Node   Temperature
+ ================================================================================================
+
+
+   Tmax  =  433.40273    
+   Tmin  =  304.74177    
+
+
+
+Nodal Gradient and Heat Flux at time step =     5  (Time =  1.0000000    )
+--------------------------------------------------------------------------------
+
+    Node  Gradient_X      Gradient_Y      Gradient_Z      Heat Flux_X     Heat Flux_Y     Heat Flux_Z
+ ==========================================================================================================
+
+ Minimum/Maximum Temperature Gradient and Heat Flux
+
+ Node            257             204             257             222             222             239
+ Min.     -20790.745      -117181.44      -202994.79      -2005976.5      -18357792.      -8426983.7    
+ Node            222             222             239             257             204             257
+ Max.      26746.354       244770.56       112359.78       1559305.9       8788608.3       15224609.    
+
+
+Nodal Heat Balance at time step =     5    (Time =  1.0000000    )
+--------------------------------------------------------------------------------
+    Node     Applied      Conduction      Convection       Radiation        Reaction   Sys. Internal         Balance
+ Input     18173.527      1.12009782E-11   0.0000000       0.0000000       0.0000000       4006.9104       13388.460    
+ Output   -6.7807998     -9.73834168E-12  -1162.5523       0.0000000       0.0000000      -21011.104      -13388.460    
+
+ Total Heating applied to the system      =  18166.746    
+ Heat convected from system to environment=  1162.5523    
+ Increase in the system internal energy   =  17004.194    
+ System heat balance=                     =-1.15687726E-09
+
+
+Nodal temperature results at time step =     6     (Time =     1.20000    )
+--------------------------------------------------------------------------------
+
+    Node   Temperature      Node   Temperature      Node   Temperature      Node   Temperature
+ ================================================================================================
+
+
+   Tmax  =  449.85155    
+   Tmin  =  303.91462    
+
+
+
+Nodal Gradient and Heat Flux at time step =     6  (Time =  1.2000000    )
+--------------------------------------------------------------------------------
+
+    Node  Gradient_X      Gradient_Y      Gradient_Z      Heat Flux_X     Heat Flux_Y     Heat Flux_Z
+ ==========================================================================================================
+
+ Minimum/Maximum Temperature Gradient and Heat Flux
+
+ Node            257             204             257             222             222            8561
+ Min.     -19314.151      -106651.18      -191460.59      -1856820.0      -16397154.      -8541702.1    
+ Node            222             222            8561             257             204             257
+ Max.      24757.600       218628.72       113889.36       1448561.3       7998838.4       14359544.    
+
+
+Nodal Heat Balance at time step =     6    (Time =  1.2000000    )
+--------------------------------------------------------------------------------
+    Node     Applied      Conduction      Convection       Radiation        Reaction   Sys. Internal         Balance
+ Input     16407.481      1.03316510E-11   0.0000000       0.0000000       0.0000000       3619.3169       12150.607    
+ Output   -6.1218634     -1.10405370E-11  -1126.7377       0.0000000       0.0000000      -18893.939      -12150.607    
+
+ Total Heating applied to the system      =  16401.360    
+ Heat convected from system to environment=  1126.7377    
+ Increase in the system internal energy   =  15274.622    
+ System heat balance=                     =-2.22826202E-09
+
+
+Nodal temperature results at time step =     7     (Time =     1.40000    )
+--------------------------------------------------------------------------------
+
+    Node   Temperature      Node   Temperature      Node   Temperature      Node   Temperature
+ ================================================================================================
+
+
+   Tmax  =  464.04219    
+   Tmin  =  303.17191    
+
+
+
+Nodal Gradient and Heat Flux at time step =     7  (Time =  1.4000000    )
+--------------------------------------------------------------------------------
+
+    Node  Gradient_X      Gradient_Y      Gradient_Z      Heat Flux_X     Heat Flux_Y     Heat Flux_Z
+ ==========================================================================================================
+
+ Minimum/Maximum Temperature Gradient and Heat Flux
+
+ Node            257            8840             257             222             222            8561
+ Min.     -17739.705      -107678.52      -178443.00      -1700089.3      -14489822.      -8688160.6    
+ Node            222             222            8561             257            8840             257
+ Max.      22667.858       193197.62       115842.14       1330477.9       8075888.7       13383225.    
+
+
+Nodal Heat Balance at time step =     7    (Time =  1.4000000    )
+--------------------------------------------------------------------------------
+    Node     Applied      Conduction      Convection       Radiation        Reaction   Sys. Internal         Balance
+ Input     14641.437      1.03945935E-11   0.0000000       0.0000000       0.0000000       3232.7559       10900.730    
+ Output   -5.4629271     -1.13221370E-11  -1082.8968       0.0000000       0.0000000      -16785.833      -10900.730    
+
+ Total Heating applied to the system      =  14635.974    
+ Heat convected from system to environment=  1082.8968    
+ Increase in the system internal energy   =  13553.077    
+ System heat balance=                     =-2.21371010E-09
+
+
+Nodal temperature results at time step =     8     (Time =     1.60000    )
+--------------------------------------------------------------------------------
+
+    Node   Temperature      Node   Temperature      Node   Temperature      Node   Temperature
+ ================================================================================================
+
+
+   Tmax  =  476.14888    
+   Tmin  =  302.50826    
+
+
+
+Nodal Gradient and Heat Flux at time step =     8  (Time =  1.6000000    )
+--------------------------------------------------------------------------------
+
+    Node  Gradient_X      Gradient_Y      Gradient_Z      Heat Flux_X     Heat Flux_Y     Heat Flux_Z
+ ==========================================================================================================
+
+ Minimum/Maximum Temperature Gradient and Heat Flux
+
+ Node            257            8840             257             222             222            8561
+ Min.     -16067.228      -107523.92      -163981.97      -1535061.2      -12615170.      -8699706.6    
+ Node            222             222            8561             257            8840             257
+ Max.      20467.483       168202.27       115996.09       1205042.1       8064293.6       12298648.    
+
+
+Nodal Heat Balance at time step =     8    (Time =  1.6000000    )
+--------------------------------------------------------------------------------
+    Node     Applied      Conduction      Convection       Radiation        Reaction   Sys. Internal         Balance
+ Input     12875.390      1.02370693E-11   0.0000000       0.0000000       0.0000000       2846.6502       9641.5956    
+ Output   -4.8039903     -1.11273962E-11  -1030.8085       0.0000000       0.0000000      -14686.428      -9641.5956    
+
+ Total Heating applied to the system      =  12870.586    
+ Heat convected from system to environment=  1030.8085    
+ Increase in the system internal energy   =  11839.778    
+ System heat balance=                     =-2.19915819E-09
+
+
+Nodal temperature results at time step =     9     (Time =     1.80000    )
+--------------------------------------------------------------------------------
+
+    Node   Temperature      Node   Temperature      Node   Temperature      Node   Temperature
+ ================================================================================================
+
+
+   Tmax  =  486.16321    
+   Tmin  =  301.92183    
+
+
+
+Nodal Gradient and Heat Flux at time step =     9  (Time =  1.8000000    )
+--------------------------------------------------------------------------------
+
+    Node  Gradient_X      Gradient_Y      Gradient_Z      Heat Flux_X     Heat Flux_Y     Heat Flux_Z
+ ==========================================================================================================
+
+ Minimum/Maximum Temperature Gradient and Heat Flux
+
+ Node            257            8840             257             222             222            8561
+ Min.     -14306.638      -105939.03      -148231.31      -1362289.3      -10762268.      -8593258.4    
+ Node            222             222            8561             257            8840             257
+ Max.      18163.857       143496.90       114576.78       1072997.8       7945427.0       11117348.    
+
+
+Nodal Heat Balance at time step =     9    (Time =  1.8000000    )
+--------------------------------------------------------------------------------
+    Node     Applied      Conduction      Convection       Radiation        Reaction   Sys. Internal         Balance
+ Input     11109.344      1.00335677E-11   0.0000000       0.0000000       0.0000000       2461.1034       8376.1708    
+ Output   -4.1450534     -1.09967025E-11  -969.67394       0.0000000       0.0000000      -12596.628      -8376.1708    
+
+ Total Heating applied to the system      =  11105.199    
+ Heat convected from system to environment=  969.67394    
+ Increase in the system internal energy   =  10135.525    
+ System heat balance=                     =-1.72985892E-09
+
+
+Nodal temperature results at time step =    10     (Time =     2.00000    )
+--------------------------------------------------------------------------------
+
+    Node   Temperature      Node   Temperature      Node   Temperature      Node   Temperature
+ ================================================================================================
+
+
+   Tmax  =  494.08666    
+   Tmin  =  301.41343    
+
+
+
+Nodal Gradient and Heat Flux at time step =    10  (Time =  2.0000000    )
+--------------------------------------------------------------------------------
+
+    Node  Gradient_X      Gradient_Y      Gradient_Z      Heat Flux_X     Heat Flux_Y     Heat Flux_Z
+ ==========================================================================================================
+
+ Minimum/Maximum Temperature Gradient and Heat Flux
+
+ Node            257            8840             257             222             222            8561
+ Min.     -12470.364      -103075.75      -131371.20      -1182724.8      -8924873.5      -8381572.4    
+ Node            222             222            8561             257            8840             257
+ Max.      15769.664       118998.31       111754.30       935277.29       7730681.2       9852840.0    
+
+
+Nodal Heat Balance at time step =    10    (Time =  2.0000000    )
+--------------------------------------------------------------------------------
+    Node     Applied      Conduction      Convection       Radiation        Reaction   Sys. Internal         Balance
+ Input     9343.2987      9.99300842E-12   0.0000000       0.0000000       0.0000000       2075.7314       7106.5194    
+ Output   -3.4861169     -1.16493388E-11  -898.55056       0.0000000       0.0000000      -10516.993      -7106.5194    
+
+ Total Heating applied to the system      =  9339.8126    
+ Heat convected from system to environment=  898.55056    
+ Increase in the system internal energy   =  8441.2621    
+ System heat balance=                     =-2.03635864E-09
+
+
+Nodal temperature results at time step =    11     (Time =     2.20000    )
+--------------------------------------------------------------------------------
+
+    Node   Temperature      Node   Temperature      Node   Temperature      Node   Temperature
+ ================================================================================================
+
+
+   Tmax  =  499.97462    
+   Tmin  =  300.98323    
+
+
+
+Nodal Gradient and Heat Flux at time step =    11  (Time =  2.2000000    )
+--------------------------------------------------------------------------------
+
+    Node  Gradient_X      Gradient_Y      Gradient_Z      Heat Flux_X     Heat Flux_Y     Heat Flux_Z
+ ==========================================================================================================
+
+ Minimum/Maximum Temperature Gradient and Heat Flux
+
+ Node            257            8840             257             222             222            8561
+ Min.     -10570.605      -99056.405      -113574.08      -997384.26      -7099139.4      -8074843.2    
+ Node            222             222            8561             257            8840             257
+ Max.      13298.457       94655.192       107664.58       792795.39       7429230.4       8518056.0    
+
+
+Nodal Heat Balance at time step =    11    (Time =  2.2000000    )
+--------------------------------------------------------------------------------
+    Node     Applied      Conduction      Convection       Radiation        Reaction   Sys. Internal         Balance
+ Input     7577.2542      9.39598427E-12   0.0000000       0.0000000       0.0000000       1690.0155       5834.2279    
+ Output   -2.8271807     -1.19288432E-11  -815.90357       0.0000000       0.0000000      -8448.5390      -5834.2279    
+
+ Total Heating applied to the system      =  7574.4270    
+ Heat convected from system to environment=  815.90357    
+ Increase in the system internal energy   =  6758.5235    
+ System heat balance=                     =-2.95403879E-09
+
+
+Nodal temperature results at time step =    12     (Time =     2.40000    )
+--------------------------------------------------------------------------------
+
+    Node   Temperature      Node   Temperature      Node   Temperature      Node   Temperature
+ ================================================================================================
+
+
+   Tmax  =  503.87867    
+   Tmin  =  300.62553    
+
+
+
+Nodal Gradient and Heat Flux at time step =    12  (Time =  2.4000000    )
+--------------------------------------------------------------------------------
+
+    Node  Gradient_X      Gradient_Y      Gradient_Z      Heat Flux_X     Heat Flux_Y     Heat Flux_Z
+ ==========================================================================================================
+
+ Minimum/Maximum Temperature Gradient and Heat Flux
+
+ Node            257            8840             257             222            9450            8561
+ Min.     -8618.5146      -93983.952      -94993.128      -807231.81      -6597951.9      -7681608.4    
+ Node            222            9450            8561             257            8840             257
+ Max.      10763.091       87972.692       102421.45       646388.59       7048796.4       7124484.6    
+
+
+Nodal Heat Balance at time step =    12    (Time =  2.4000000    )
+--------------------------------------------------------------------------------
+    Node     Applied      Conduction      Convection       Radiation        Reaction   Sys. Internal         Balance
+ Input     5811.2089      1.05838814E-11   0.0000000       0.0000000       0.0000000       1303.5860       4560.3176    
+ Output   -2.1682442     -9.68943686E-12  -718.99101       0.0000000       0.0000000      -6393.6357      -4560.3176    
+
+ Total Heating applied to the system      =  5809.0407    
+ Heat convected from system to environment=  718.99101    
+ Increase in the system internal energy   =  5090.0496    
+ System heat balance=                     =-2.73939804E-09
+
+
+Nodal temperature results at time step =    13     (Time =     2.60000    )
+--------------------------------------------------------------------------------
+
+    Node   Temperature      Node   Temperature      Node   Temperature      Node   Temperature
+ ================================================================================================
+
+
+   Tmax  =  505.84863    
+   Tmin  =  300.36373    
+
+
+
+Nodal Gradient and Heat Flux at time step =    13  (Time =  2.6000000    )
+--------------------------------------------------------------------------------
+
+    Node  Gradient_X      Gradient_Y      Gradient_Z      Heat Flux_X     Heat Flux_Y     Heat Flux_Z
+ ==========================================================================================================
+
+ Minimum/Maximum Temperature Gradient and Heat Flux
+
+ Node            257            8840            4221             222            9450            8561
+ Min.     -6624.3034      -87949.227      -86028.512      -613163.50      -6182014.8      -7209387.9    
+ Node            222            9450            8561             257            8840            4221
+ Max.      8175.5133       82426.864       96125.173       496822.75       6596192.0       6452138.4    
+
+
+Nodal Heat Balance at time step =    13    (Time =  2.6000000    )
+--------------------------------------------------------------------------------
+    Node     Applied      Conduction      Convection       Radiation        Reaction   Sys. Internal         Balance
+ Input     4045.1614      9.00808122E-12   0.0000000       0.0000000       0.0000000       915.19607       3289.2007    
+ Output   -1.5093069     -1.14814289E-11  -602.31722       0.0000000       0.0000000      -4356.5310      -3289.2007    
+
+ Total Heating applied to the system      =  4043.6521    
+ Heat convected from system to environment=  602.31722    
+ Increase in the system internal energy   =  3441.3349    
+ System heat balance=                     =-2.02771844E-09
+
+
+Nodal temperature results at time step =    14     (Time =     2.80000    )
+--------------------------------------------------------------------------------
+
+    Node   Temperature      Node   Temperature      Node   Temperature      Node   Temperature
+ ================================================================================================
+
+
+   Tmax  =  505.93766    
+   Tmin  =  300.22858    
+
+
+
+Nodal Gradient and Heat Flux at time step =    14  (Time =  2.8000000    )
+--------------------------------------------------------------------------------
+
+    Node  Gradient_X      Gradient_Y      Gradient_Z      Heat Flux_X     Heat Flux_Y     Heat Flux_Z
+ ==========================================================================================================
+
+ Minimum/Maximum Temperature Gradient and Heat Flux
+
+ Node             65            8840            4221             222            9450            8561
+ Min.     -5560.5885      -81039.289      -79658.647      -416072.26      -5704380.1      -6665420.5    
+ Node            222            9450            8561              65            8840            4221
+ Max.      5547.6301       76058.401       88872.274       417044.13       6077946.7       5974398.5    
+
+
+Nodal Heat Balance at time step =    14    (Time =  2.8000000    )
+--------------------------------------------------------------------------------
+    Node     Applied      Conduction      Convection       Radiation        Reaction   Sys. Internal         Balance
+ Input     2279.1161      1.05526562E-11   0.0000000       0.0000000       0.0000000       525.96910       2073.6565    
+ Output  -0.85037046     -1.03283494E-11  -453.13789       0.0000000       0.0000000      -2351.0970      -2073.6565    
+
+ Total Heating applied to the system      =  2278.2657    
+ Heat convected from system to environment=  453.13789    
+ Increase in the system internal energy   =  1825.1279    
+ System heat balance=                     =-1.29148248E-09
+
+
+Nodal temperature results at time step =    15     (Time =     3.00000    )
+--------------------------------------------------------------------------------
+
+    Node   Temperature      Node   Temperature      Node   Temperature      Node   Temperature
+ ================================================================================================
+
+
+   Tmax  =  504.23139    
+   Tmin  =  300.20367    
+
+
+
+Nodal Gradient and Heat Flux at time step =    15  (Time =  3.0000000    )
+--------------------------------------------------------------------------------
+
+    Node  Gradient_X      Gradient_Y      Gradient_Z      Heat Flux_X     Heat Flux_Y     Heat Flux_Z
+ ==========================================================================================================
+
+ Minimum/Maximum Temperature Gradient and Heat Flux
+
+ Node             65            8840            4221             222            9450            8561
+ Min.     -5584.0907      -73381.377      -72553.550      -217400.81      -5174042.8      -6060575.7    
+ Node            222            9450            8561              65            8840            4221
+ Max.      2898.6774       68987.237       80807.677       418806.80       5503603.3       5441516.3    
+
+
+Nodal Heat Balance at time step =    15    (Time =  3.0000000    )
+--------------------------------------------------------------------------------
+    Node     Applied      Conduction      Convection       Radiation        Reaction   Sys. Internal         Balance
+ Input     513.07095      1.08630369E-11   0.0000000       0.0000000       0.0000000       1038.0285       1421.8213    
+ Output  -0.19143403     -1.04357061E-11  -215.04098       0.0000000       0.0000000      -1335.8671      -1421.8213    
+
+ Total Heating applied to the system      =  512.87952    
+ Heat convected from system to environment=  215.04098    
+ Increase in the system internal energy   =  297.83854    
+ System heat balance=                     =-2.75576895E-10
+
+
+Nodal temperature results at time step =    16     (Time =     3.06000    )
+--------------------------------------------------------------------------------
+
+    Node   Temperature      Node   Temperature      Node   Temperature      Node   Temperature
+ ================================================================================================
+
+
+   Tmax  =  503.57734    
+   Tmin  =  300.21266    
+
+
+
+Nodal Gradient and Heat Flux at time step =    16  (Time =  3.0599999    )
+--------------------------------------------------------------------------------
+
+    Node  Gradient_X      Gradient_Y      Gradient_Z      Heat Flux_X     Heat Flux_Y     Heat Flux_Z
+ ==========================================================================================================
+
+ Minimum/Maximum Temperature Gradient and Heat Flux
+
+ Node             65            8840            4221             248            9450            8561
+ Min.     -5578.0516      -71075.569      -70412.035      -172290.58      -5014524.3      -5878612.8    
+ Node            248            9450            8561              65            8840            4221
+ Max.      2297.2077       66860.323       78381.504       418353.87       5330667.7       5280902.6    
+
+
+Nodal Heat Balance at time step =    16    (Time =  3.0599999    )
+--------------------------------------------------------------------------------
+    Node     Applied      Conduction      Convection       Radiation        Reaction   Sys. Internal         Balance
+ Input     0.0000000      1.19776097E-11   0.0000000       0.0000000       0.0000000       1376.6726       1346.8352    
+ Output    0.0000000     -1.12062494E-11  -106.42798       0.0000000       0.0000000      -1270.2446      -1346.8352    
+
+ Heat convected from system to environment=  106.42798    
+ Decrease in the system internal energy   = -106.42798    
+ System heat balance=                     = 1.68483894E-10
+
+Maximum Memory Used in MegaBytes  (MAXMB)  =       163
+
+
+Solution Time log
+--------------------------------------------------------------------------------
+  Input phase                                     =          0.0
+  Assemblage of matrices                          =        132.5
+  Preconditioning of conductivity matrix          =        172.2
+  Solution of equations                           =         12.2
+  Miscellaneous calculations                      =          2.2
+  Total Solution Time                             =        319.0
+
+Maximum Memory Used in MegaBytes  (MAXMB)  =       163
+
